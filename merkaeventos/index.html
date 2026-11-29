@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merka Eventos | Producción de eventos empresariales</title>
+  <meta name="description" content="Diseñamos y producimos eventos empresariales memorables: congresos, lanzamientos, convenciones, activaciones y experiencias de marca.">
+  <meta name="theme-color" content="#10194d">
+  <link rel="canonical" href="https://lacosanostrackstudio.github.io/webs/merkaeventos/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:site_name" content="Merka Eventos">
+  <meta property="og:title" content="Merka Eventos | Experiencias que conectan">
+  <meta property="og:description" content="Producción integral de eventos empresariales, ferias, congresos y lanzamientos.">
+  <meta property="og:url" content="https://lacosanostrackstudio.github.io/webs/merkaeventos/">
+  <meta property="og:image" content="https://lacosanostrackstudio.github.io/webs/merkaeventos/assets/portada-merka-feria.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Merka Eventos | Ferias y eventos empresariales">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Merka Eventos | Experiencias que conectan">
+  <meta name="twitter:description" content="Producción integral de eventos empresariales y experiencias de marca.">
+  <meta name="twitter:image" content="https://lacosanostrackstudio.github.io/webs/merkaeventos/assets/portada-merka-feria.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .stage-logo {
+      position: absolute;
+      left: 69%;
+      top: 65%;
+      width: min(30vw, 540px);
+      transform: translate(-50%, -50%);
+      filter: brightness(0) invert(1) drop-shadow(0 8px 15px #13103399);
+      pointer-events: none;
+      animation: levitar 5s ease-in-out infinite alternate;
+    }
+    @keyframes levitar { to { translate: 0 -14px; } }
+    @media (max-width: 1350px) {
+      .hero-content { width: 49%; }
+      .stage-logo { left: 75%; }
+    }
+    @media (max-width: 980px) {
+      .hero { flex-direction: column; align-items: flex-start; justify-content: center; padding: 118px 6% 90px; }
+      .hero-content { width: 100%; margin: 0; padding: 0; }
+      .stage-logo { position: static; transform: none; width: min(57vw, 300px); margin: 32px auto 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .stage-logo { animation: none; } }
+    .intro,.services,.process{position:relative}
+    .intro, .services, .process {
+      --expo-icon-size: clamp(112px, 17vw, 232px);
+      padding-top: calc(var(--expo-icon-size) + 44px);
+    }
+    .expo-icon {
+      position: absolute;
+      top: 22px;
+      right: 7%;
+      width: var(--expo-icon-size);
+      height: var(--expo-icon-size);
+      color: #855984;
+      opacity: .48;
+      pointer-events: none;
+      animation: expo-float 4s ease-in-out infinite alternate;
+    }
+    @keyframes expo-float{to{transform:translateY(-7px) rotate(4deg)}}
+    @media(prefers-reduced-motion:reduce){.expo-icon{animation:none}}
+  </style>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Merka Eventos, inicio">
+      <img src="assets/logo.png" alt="Merka Eventos">
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav id="nav" aria-label="Navegación principal">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#experiencias">Experiencias</a>
+      <a class="nav-cta" href="https://wa.me/18493580204?text=Hola%20Merka%20Eventos%2C%20deseo%20cotizar%20un%20evento%20empresarial." target="_blank" rel="noopener">Cotizar evento</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <span class="eyebrow">Producción integral de eventos</span>
+        <h1>Ferias y expos que <em>conectan empresas.</em></h1>
+        <p>Organizamos ferias empresariales donde las marcas presentan sus productos y conocen nuevos compradores. Coordinamos la distribución de stands, el montaje y la atención a los expositores.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://wa.me/18493580204?text=Hola%20Merka%20Eventos%2C%20deseo%20cotizar%20un%20evento%20empresarial." target="_blank" rel="noopener">Hablemos de tu evento</a>
+          <a class="button button-ghost" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+      <img class="stage-logo" src="assets/logo.png" alt="" aria-hidden="true">
+      <div class="hero-strip">
+        <span>Congresos</span><i></i><span>Lanzamientos</span><i></i><span>Convenciones</span><i></i><span>Activaciones</span>
+      </div>
+    </section>
+
+    <section class="intro section" id="nosotros">
+      <svg class="expo-icon" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 12h40l-4-7H8zM8 13v25m32-25v25M5 38h38M12 25h24v12"/></svg>
+      <div class="section-kicker">Merka Eventos</div>
+      <div class="intro-copy reveal">
+        <h2>Tu visión, llevada a escena con estrategia y precisión.</h2>
+        <p>Somos aliados de empresas que quieren comunicar, celebrar y conectar de una forma memorable. Integramos creatividad, logística, producción técnica y atención al detalle en una sola experiencia.</p>
+      </div>
+      <div class="intro-aside reveal">
+        <p>Nos ocupamos de cada fase para que tu equipo disfrute el resultado y tus invitados vivan el momento.</p>
+        <a class="text-link" href="https://wa.me/18493580204?text=Hola%20Merka%20Eventos%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20sus%20servicios." target="_blank" rel="noopener">Conversemos</a>
+      </div>
+    </section>
+
+    <section class="services section" id="servicios">
+      <svg class="expo-icon" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m16 3 8 14 8-14M12 17h24v27H12zM18 26h12m-12 8h9"/></svg>
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow dark">Soluciones a tu medida</span>
+          <h2>Todo lo que tu evento necesita, en un solo equipo.</h2>
+        </div>
+        <p>Creamos una propuesta coherente con los objetivos, la audiencia y la identidad de tu empresa.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal"><span>01</span><div class="icon">✦</div><h3>Concepto creativo</h3><p>Desarrollamos la idea, narrativa, ambientación e identidad visual que darán personalidad a la experiencia.</p></article>
+        <article class="service-card reveal"><span>02</span><div class="icon">◆</div><h3>Producción y logística</h3><p>Planificación, coordinación de proveedores, montaje, operación y supervisión integral en cada etapa.</p></article>
+        <article class="service-card reveal"><span>03</span><div class="icon">◉</div><h3>Producción audiovisual</h3><p>Sonido, iluminación, pantallas, contenido, transmisión y recursos técnicos para una puesta en escena impactante.</p></article>
+        <article class="service-card reveal"><span>04</span><div class="icon">✺</div><h3>Experiencias de marca</h3><p>Activaciones, lanzamientos y momentos diseñados para generar conexión real con tus invitados.</p></article>
+      </div>
+    </section>
+
+    <section class="showcase" id="experiencias">
+      <div class="showcase-image reveal">
+        <img src="assets/feria.webp" alt="Feria empresarial con stands y visitantes" loading="lazy">
+      </div>
+      <div class="showcase-copy reveal">
+        <span class="eyebrow">Experiencias empresariales</span>
+        <h2>Tu expo, del primer plano a la apertura de puertas.</h2>
+        <p>Diseñamos el recorrido del público, reservamos espacios para demostraciones y coordinamos la agenda de cada expositor.</p>
+        <div class="event-tags">
+          <span>Ferias comerciales y expos</span>
+          <span>Convenciones y congresos</span>
+          <span>Lanzamientos de productos</span>
+          <span>Galas y premiaciones</span>
+          <span>Team building</span>
+          <span>Activaciones de marca</span>
+          <span>Eventos institucionales</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section">
+      <svg class="expo-icon" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M40.00 24.00 L39.91 25.71 L43.73 27.25 L42.77 30.89 L38.68 30.35 L36.94 33.40 L35.87 34.73 L38.05 38.23 L35.14 40.61 L32.14 37.77 L28.94 39.22 L27.29 39.66 L27.00 43.77 L23.25 43.99 L22.49 39.93 L19.06 39.22 L17.46 38.60 L14.81 41.76 L11.64 39.73 L13.42 36.00 L11.06 33.40 L10.13 31.97 L6.12 32.97 L4.76 29.46 L8.39 27.49 L8.00 24.00 L8.09 22.29 L4.27 20.75 L5.23 17.11 L9.32 17.65 L11.06 14.60 L12.13 13.27 L9.95 9.77 L12.86 7.39 L15.86 10.23 L19.06 8.78 L20.71 8.34 L21.00 4.23 L24.75 4.01 L25.51 8.07 L28.94 8.78 L30.54 9.40 L33.19 6.24 L36.36 8.27 L34.58 12.00 L36.94 14.60 L37.87 16.03 L41.88 15.03 L43.24 18.54 L39.61 20.51Z"/><circle cx="24" cy="24" r="7"/></svg>
+      <div class="section-heading reveal">
+        <div><span class="eyebrow dark">Nuestra forma de trabajar</span><h2>Un proceso claro. Un resultado extraordinario.</h2></div>
+      </div>
+      <div class="process-grid">
+        <article class="reveal"><b>01</b><h3>Escuchamos</h3><p>Conocemos tus objetivos, audiencia, alcance y expectativas.</p></article>
+        <article class="reveal"><b>02</b><h3>Diseñamos</h3><p>Convertimos el brief en un concepto y un plan de producción.</p></article>
+        <article class="reveal"><b>03</b><h3>Producimos</h3><p>Coordinamos cada detalle con orden, calidad y seguimiento.</p></article>
+        <article class="reveal"><b>04</b><h3>Hacemos que suceda</h3><p>Ejecutamos la experiencia y cuidamos cada momento.</p></article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="cta-orb" aria-hidden="true"></div>
+      <div class="cta-content reveal">
+        <span class="eyebrow">¿Tienes un evento en mente?</span>
+        <h2>Hagamos que tu próxima gran idea cobre vida.</h2>
+        <p>Cuéntanos qué estás planeando y preparemos juntos una experiencia hecha a la medida de tu empresa.</p>
+        <a class="button button-light" href="https://wa.me/18493580204?text=Hola%20Merka%20Eventos%2C%20deseo%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">Solicitar cotización</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/logo.png" alt="Merka Eventos">
+    <p>Experiencias empresariales diseñadas para conectar, inspirar y permanecer.</p>
+    <div class="footer-contact">
+      <a href="tel:+18493580204">+1 (849) 358-0204</a>
+      <a href="https://wa.me/18493580204" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <small>© <span id="year"></span> Merka Eventos — Ryalam Group. Todos los derechos reservados.</small>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/18493580204?text=Hola%20Merka%20Eventos%2C%20deseo%20cotizar%20un%20evento." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WA</a>
+  <script src="script.js"></script>
+</body>
+</html>
